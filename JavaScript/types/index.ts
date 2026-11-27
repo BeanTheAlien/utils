@@ -1,0 +1,1 @@
+export type TBool<inBool extends boolean, IfTrue, IfFalse> = inBool extends true ? IfTrue : IfFalse;

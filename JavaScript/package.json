@@ -11,7 +11,8 @@
   "exports": {
     "./utils": "./utils/index.js",
     "./picker": "./picker/index.js",
-    "./io": "./io/index.js"
+    "./io": "./io/index.js",
+    "./types": "./types/index.ts"
   },
   "keywords": [],
   "author": "",
