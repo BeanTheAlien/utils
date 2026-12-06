@@ -12,7 +12,7 @@
     "./utils": "./utils/index.js",
     "./picker": "./picker/index.js",
     "./io": "./io/index.js",
-    "./types": "./types/index.ts"
+    "./types": "./utils/types/index.ts"
   },
   "keywords": [],
   "author": "",
